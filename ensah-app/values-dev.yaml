@@ -1,7 +1,7 @@
 api:
   image:
     repository: ghcr.io/douae-abdouni/ensah-api
-    tag: "c05cf36d0799df3b0327abae074f71982b947a3e"
+    tag: "17f0658b6d6c8b275013fe0e581b1770f5259625"
   replicas: 1
   resources:
     requests: {cpu: 50m, memory: 64Mi}
