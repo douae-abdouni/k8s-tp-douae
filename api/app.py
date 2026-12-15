@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/api/health")
 def health():
-    return jsonify(status="ok", message="API ENSAH OK")
+    return jsonify(status="ok", message="API ENSAH v2")
 
 
 if __name__ == "__main__":
