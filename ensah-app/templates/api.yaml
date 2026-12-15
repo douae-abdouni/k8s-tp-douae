@@ -36,10 +36,10 @@ spec:
         - name: tmp
           mountPath: /tmp
         readinessProbe:
-          httpGet: { path: /api/health, port: 9999 }
+          httpGet: { path: /api/health, port: {{ .Values.api.port }} }
           periodSeconds: 5
         livenessProbe:
-          httpGet: { path: /api/health, port: 9999 }
+          httpGet: { path: /api/health, port: {{ .Values.api.port }} }
           initialDelaySeconds: 10
           periodSeconds: 10
       volumes:
