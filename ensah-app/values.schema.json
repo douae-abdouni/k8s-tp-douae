@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["api", "postgres"],
+  "properties": {
+    "api": {
+      "type": "object",
+      "required": ["replicas", "image"],
+      "properties": {
+        "replicas": { "type": "integer", "minimum": 1 },
+        "image": {
+          "type": "object",
+          "required": ["tag"],
+          "properties": {
+            "tag": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+    "postgres": {
+      "type": "object",
+      "properties": {
+        "storage": { "type": "string", "pattern": "^[0-9]+(Mi|Gi|Ti)$" }
+      }
+    }
+  }
+}
