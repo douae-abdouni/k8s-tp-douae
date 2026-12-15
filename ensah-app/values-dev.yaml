@@ -1,11 +1,11 @@
 api:
   image:
     repository: ghcr.io/douae-abdouni/ensah-api
-    tag: "init"
+    tag: "6e38b0a9dc10def7aff16a84998e15c66ae0f2c2"
   replicas: 1
   resources:
-    requests: { cpu: 50m, memory: 64Mi }
-    limits: { cpu: 250m, memory: 192Mi }
+    requests: {cpu: 50m, memory: 64Mi}
+    limits: {cpu: 250m, memory: 192Mi}
 frontend:
   replicas: 1
 postgres:
